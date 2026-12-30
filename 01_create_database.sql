@@ -1,0 +1,1 @@
+CREATE TABLE shipments (shipment_id TEXT PRIMARY KEY, ship_date TEXT, carrier TEXT, destination_region TEXT, shipping_mode TEXT, distance_km INTEGER, promised_days INTEGER, actual_days INTEGER, shipping_cost REAL, delivered_late INTEGER);

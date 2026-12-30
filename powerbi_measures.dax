@@ -1,0 +1,2 @@
+// Starter measures; adapt table/column names to the imported CSV table.
+Record Count = COUNTROWS(Data)
